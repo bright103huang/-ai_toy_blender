@@ -19,8 +19,9 @@ def build_body(scale: float = 1.0):
     body.scale = (0.9 * scale, 0.7 * scale, 1.0 * scale)
     # Add subdivision for smoothness
     bpy.ops.object.modifier_add(type="SUBSURF")
-    body.modifiers["Subdivision"].levels = 2
-    body.modifiers["Subdivision"].render_levels = 2
+    subdiv = body.modifiers[-1]
+    subdiv.levels = 2
+    subdiv.render_levels = 2
     bpy.ops.object.shade_smooth()
     return body
 

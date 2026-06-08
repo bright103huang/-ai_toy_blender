@@ -40,12 +40,9 @@ def set_expression(expression: str = "happy"):
         eye.location.z = 0.35 + config["z_offset"]
 
     # Pout: tilt eyes slightly inward
-    if expression == "pout":
-        eye_l.rotation_z = 0.15
-        eye_r.rotation_z = -0.15
-    else:
-        eye_l.rotation_z = 0.0
-        eye_r.rotation_z = 0.0
+    rot = (0, 0, 0.15) if expression == "pout" else (0, 0, 0)
+    eye_l.rotation_euler = rot
+    eye_r.rotation_euler = rot
 
     print(f"Expression set to: {expression}")
 
