@@ -1,0 +1,14 @@
+{
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Bash(curl *)",
+      "Bash(npx claude-mem *)",
+      "Bash(claude *)",
+      "Bash(luau-analyze *)",
+      "Bash(luau *)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
