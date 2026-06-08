@@ -1,0 +1,7 @@
+# Generated files
+__pycache__/
+.superpowers/
+*.pyc
+
+# Output artifacts
+outputs/
